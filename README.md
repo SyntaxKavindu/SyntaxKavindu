@@ -17,8 +17,8 @@
 I enjoy building things from the ground up to understand how they really work, from flight control firmware to language models.
 
 - 🔭 **Building:** a drone flight controller (STM32, EKF sensor fusion) with a Qt/C++ Ground Control Station
-- 🧠 **Exploring:** a decoder-only LLM built from scratch in PyTorch
-- 🌱 **Learning:** C++, Java, Python and PHP
+- 🧠 **Exploring:** AI and robotics, especially how to bring AI into robots and build autonomous robotic systems
+- 🌱 **Learning:** C++, Assembly, Embedded Systems, AI and Mechatronics
 - 🤝 **Open to:** collaboration and guidance in Deep Learning
 
 ---
@@ -82,5 +82,5 @@ I enjoy building things from the ground up to understand how they really work, f
 ---
 
 <p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=SyntaxKavindu&icon=5&color=3" alt="Visitor count"/>
+  <img src="https://komarev.com/ghpvc/?username=SyntaxKavindu&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
 </p>
